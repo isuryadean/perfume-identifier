@@ -1,0 +1,5 @@
+train: dataset/images
+val: dataset/images
+
+nc: 2
+names: ["Antonio Banderas The Secret", "Fakhar Black Lattafa"]

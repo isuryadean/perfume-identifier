@@ -1,0 +1,19 @@
+# YOLOv8
+ultralytics==8.0.134
+
+# OpenCV with contrib modules for trackers
+opencv-contrib-python==4.7.0.72
+
+# TensorFlow (for loading your previous classifier if needed)
+tensorflow==2.15.0
+
+# Numerical computations
+numpy==1.25.2
+
+# Web scraping (optional for Fragrantica)
+beautifulsoup4==4.12.2
+requests==2.32.0
+
+# Optional utilities
+matplotlib==3.8.0
+pandas==2.1.0
